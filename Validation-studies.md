@@ -15,3 +15,5 @@ Here are some studies with potential observations we can compare to the model pr
 [Enhanced Phagocytic Activity of HIV-Specific Antibodies Correlates with Natural Production of Immunoglobulins with Skewed Affinity for FcγR2a and FcγR2b](http://jvi.asm.org/content/87/10/5468.short)
 
 [Natural variation in Fc glycosylation of HIV-specific antibodies impacts antiviral activity](https://www.jci.org/articles/view/65708)
+
+[Identification of antibody glycosylation structures that predict monoclonal antibody Fc-effector function](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429604/)
