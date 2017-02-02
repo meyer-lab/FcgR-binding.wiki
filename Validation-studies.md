@@ -2,21 +2,21 @@ Here are some studies with potential observations we can compare to the model pr
 
 ## Cancer
 
-### [Divergent immunoglobulin g subclass activity through selective Fc receptor binding.](http://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi?dbfrom=pubmed&id=16322460&retmode=ref&cmd=prlinks)
+#### [Divergent immunoglobulin g subclass activity through selective Fc receptor binding.](http://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi?dbfrom=pubmed&id=16322460&retmode=ref&cmd=prlinks)
 
 Figure 1B from this paper seems like something we should be able to dig right into.
 
 
-### [Inhibitory Fc receptors modulate in vivo cytoxicity against tumor targets](http://www.nature.com/nm/journal/v6/n4/full/nm0400_443.html)
+#### [Inhibitory Fc receptors modulate in vivo cytoxicity against tumor targets](http://www.nature.com/nm/journal/v6/n4/full/nm0400_443.html)
 
-[Tumor location determines tissue-specific recruitment of tumor-associated macrophages and antibody-dependent immunotherapy response](http://immunology.sciencemag.org/lookup/doi/10.1126/sciimmunol.aah6413)
+#### [Tumor location determines tissue-specific recruitment of tumor-associated macrophages and antibody-dependent immunotherapy response](http://immunology.sciencemag.org/lookup/doi/10.1126/sciimmunol.aah6413)
 
 ## HIV
 
-[Machine Learning Methods Enable Predictive Modeling of Antibody Feature:Function Relationships in RV144 Vaccinees](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004185)
+#### [Machine Learning Methods Enable Predictive Modeling of Antibody Feature:Function Relationships in RV144 Vaccinees](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004185)
 
-[Enhanced Phagocytic Activity of HIV-Specific Antibodies Correlates with Natural Production of Immunoglobulins with Skewed Affinity for FcγR2a and FcγR2b](http://jvi.asm.org/content/87/10/5468.short)
+#### [Enhanced Phagocytic Activity of HIV-Specific Antibodies Correlates with Natural Production of Immunoglobulins with Skewed Affinity for FcγR2a and FcγR2b](http://jvi.asm.org/content/87/10/5468.short)
 
-[Natural variation in Fc glycosylation of HIV-specific antibodies impacts antiviral activity](https://www.jci.org/articles/view/65708)
+#### [Natural variation in Fc glycosylation of HIV-specific antibodies impacts antiviral activity](https://www.jci.org/articles/view/65708)
 
-[Identification of antibody glycosylation structures that predict monoclonal antibody Fc-effector function](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429604/)
+#### [Identification of antibody glycosylation structures that predict monoclonal antibody Fc-effector function](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429604/)
