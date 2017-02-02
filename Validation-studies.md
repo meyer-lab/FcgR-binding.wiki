@@ -13,3 +13,5 @@ Here are some studies with potential observations we can compare to the model pr
 [Machine Learning Methods Enable Predictive Modeling of Antibody Feature:Function Relationships in RV144 Vaccinees](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004185)
 
 [Enhanced Phagocytic Activity of HIV-Specific Antibodies Correlates with Natural Production of Immunoglobulins with Skewed Affinity for FcγR2a and FcγR2b](http://jvi.asm.org/content/87/10/5468.short)
+
+[Natural variation in Fc glycosylation of HIV-specific antibodies impacts antiviral activity](https://www.jci.org/articles/view/65708)
