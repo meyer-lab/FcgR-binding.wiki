@@ -20,3 +20,7 @@ Figure 1B from this paper seems like something we should be able to dig right in
 #### [Natural variation in Fc glycosylation of HIV-specific antibodies impacts antiviral activity](https://www.jci.org/articles/view/65708)
 
 #### [Identification of antibody glycosylation structures that predict monoclonal antibody Fc-effector function](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429604/)
+
+## Autoimmunity
+
+#### [Elucidating the interplay between IgG-Fc valency and FcγR activation for the design of immune complex inhibitors](http://stm.sciencemag.org/content/8/365/365ra158.short)
