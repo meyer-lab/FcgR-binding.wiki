@@ -9,6 +9,7 @@ Here are some studies with potential observations we can compare to the model pr
 ## HIV
 
 - **[Broadly Neutralizing Anti-HIV-1 Antibodies Require Fc Effector Functions for In Vivo Activity](http://www.sciencedirect.com/science/article/pii/S0092867414010551)**
+- **[Dissecting Polyclonal Vaccine-Induced Humoral Immunity against HIV Using Systems Serology](http://www.cell.com/cell/abstract/S0092-8674(15)01341-0)**
 - [Machine Learning Methods Enable Predictive Modeling of Antibody Feature:Function Relationships in RV144 Vaccinees](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004185)
 - [Enhanced Phagocytic Activity of HIV-Specific Antibodies Correlates with Natural Production of Immunoglobulins with Skewed Affinity for FcγR2a and FcγR2b](http://jvi.asm.org/content/87/10/5468.short)
 - [Natural variation in Fc glycosylation of HIV-specific antibodies impacts antiviral activity](https://www.jci.org/articles/view/65708)
