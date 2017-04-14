@@ -13,6 +13,8 @@ Figure 1B from this paper seems like something we should be able to dig right in
 
 ## HIV
 
+### [Broadly Neutralizing Anti-HIV-1 Antibodies Require Fc Effector Functions for In Vivo Activity](http://www.sciencedirect.com/science/article/pii/S0092867414010551)
+
 #### [Machine Learning Methods Enable Predictive Modeling of Antibody Feature:Function Relationships in RV144 Vaccinees](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004185)
 
 #### [Enhanced Phagocytic Activity of HIV-Specific Antibodies Correlates with Natural Production of Immunoglobulins with Skewed Affinity for FcγR2a and FcγR2b](http://jvi.asm.org/content/87/10/5468.short)
