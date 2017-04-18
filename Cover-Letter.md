@@ -1,5 +1,5 @@
-Science/AAAS
-1200 New York Avenue NW
+Science/AAAS  
+1200 New York Avenue NW  
 Washington, DC 20005
 
 Dear Editors,
