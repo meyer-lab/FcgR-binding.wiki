@@ -3,7 +3,6 @@ Here are some studies with potential observations we can compare to the model pr
 ## Cancer
 
 - **[Divergent immunoglobulin g subclass activity through selective Fc receptor binding.](http://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi?dbfrom=pubmed&id=16322460&retmode=ref&cmd=prlinks)**
-- [Tumor location determines tissue-specific recruitment of tumor-associated macrophages and antibody-dependent immunotherapy response](http://immunology.sciencemag.org/lookup/doi/10.1126/sciimmunol.aah6413)
 - [Engineered antibody Fc variants with enhanced effector function](http://www.pnas.org/content/103/11/4005.full)
 
 ## HIV
