@@ -2,7 +2,7 @@
 
 Dear XX,
 
-We are pleased to submit an original manuscript entitled "XX," for consideration as an article in *Cell*. 
+We are pleased to submit an original manuscript entitled "Dissecting FcγR Regulation Through a Multivalent Binding Model," for consideration as an article in *Cell*. 
 
 
 
