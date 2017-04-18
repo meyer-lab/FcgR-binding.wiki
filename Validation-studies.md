@@ -9,7 +9,6 @@ Here are some studies with potential observations we can compare to the model pr
 ## HIV
 
 - **[Broadly Neutralizing Anti-HIV-1 Antibodies Require Fc Effector Functions for In Vivo Activity](http://www.sciencedirect.com/science/article/pii/S0092867414010551)**
-- **[Dissecting Polyclonal Vaccine-Induced Humoral Immunity against HIV Using Systems Serology](http://www.cell.com/cell/abstract/S0092-8674(15)01341-0)**
 
 ## Autoimmunity
 
