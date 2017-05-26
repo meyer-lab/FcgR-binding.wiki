@@ -17,3 +17,4 @@
 - What seems like a good publication strategy?
   - In current form should be safe for Cell Systems, PLOS Comp Bio, or could try Cell (theory), Science
   - Experiments might strengthen, or could be follow on work
+  - [Human Frontier Science Program](http://www.hfsp.org)
